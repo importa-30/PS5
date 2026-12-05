@@ -2,12 +2,12 @@
   {
     "name": "kstuff",
     "filename": "kstuff.elf",
-    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-    "description": "Kstuff-ng 1.03 Beta",
-    "last_update": "2026-12-03",
-    "version": "v1.03",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+    "description": "Kstuff-NG 1.04 Beta",
+    "last_update": "2026-12-04",
+    "version": "v1.04",
     "category": "System & Jailbreak"
   },
   {
@@ -23,13 +23,13 @@
   },
   {
     "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+    "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
     "description": "New",
-    "last_update": "2026-11-29",
-    "version": "v0.6.1",
+    "last_update": "2026-12-05",
+    "version": "v0.6.2",
     "category": "Utilities & Tools"
   },
   {
