@@ -13,13 +13,13 @@
   {
     "name": "garlic-savemgr",
     "filename": "garlic-savemgr.elf",
-    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
+    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
     "source": "https://github.com/earthonion/garlic-savemgr/releases",
-    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
-    "description": "Support save uploads up to 11 GiB and extend browser uploads to one hour. This also includes the folder-encryption fix from v2.0.3.\\n\\nValidation: all 10 Playwright UI tests...",
-    "last_update": "2026-12-04",
-    "version": "v2.0.4",
-    "category": "Networking & Servers"
+    "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+    "description": "Adds encrypted multi-save ZIP imports. Raw sdimg images are imported individually, while decrypted multi-save archives continue through per-folder PFS creation and geometry...",
+    "last_update": "2026-12-17",
+    "version": "v2.0.6",
+    "category": "Utilities & Tools"
   },
   {
     "name": "ps5-dump-forge",
