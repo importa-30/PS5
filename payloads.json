@@ -23,13 +23,13 @@
   },
   {
     "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge-0.7.0-ps5.elf",
-    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+    "filename": "ps5-dump-forge-0.7.2-ps5.elf",
+    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
-    "description": "PS4 dumps, PS5 update patch and in-app updates for PC",
-    "last_update": "2026-12-19",
-    "version": "v0.7.0",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+    "description": "New",
+    "last_update": "2026-12-23",
+    "version": "v0.7.2",
     "category": "Utilities & Tools"
   },
   {
@@ -67,13 +67,13 @@
   },
   {
     "name": "WelcomeHubActivator",
-    "filename": "WelcomeHubActivator-v1.2.0.elf",
-    "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+    "filename": "WelcomeHubActivator-v1.3.0.elf",
+    "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
     "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
-    "description": "Improve UI",
-    "last_update": "2026-10-23",
-    "version": "v1.2.0",
+    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+    "description": "Keep Welcome Hub visible and restart Home UI",
+    "last_update": "2026-12-23",
+    "version": "v1.3.0",
     "category": "Utilities & Tools"
   }
 ]
