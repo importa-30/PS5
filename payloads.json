@@ -1,13 +1,24 @@
 [
   {
     "name": "kstuff",
-    "filename": "kstuff.elf",
-    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+    "filename": "kstuff-14xx.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-    "description": "Supports Firmware 1.00-13.60",
-    "last_update": "2026-12-16",
-    "version": "v1.05",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+    "description": "Supports Firmware 1.00-14.42",
+    "last_update": "2026-12-26",
+    "version": "v1.06",
+    "category": "System & Jailbreak"
+  },
+  {
+    "name": "kstuff",
+    "filename": "kstuff.elf",
+    "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+    "description": "Supports Firmware 1.00-14.42",
+    "last_update": "2026-12-26",
+    "version": "v1.06",
     "category": "System & Jailbreak"
   },
   {
